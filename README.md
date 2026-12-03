@@ -7,6 +7,12 @@ scribble strips, colour-coded knobs and LED meters.
 Requires LUNA 3.1.1 or later. The EQ and the Reverb and Delay buses use LUNA's built-in LUNA
 Channel plug-in.
 
+Along the top are the cassette (click it to open or create a session), tempo, tape counter and
+transport. Each track gets a channel strip with its input, a four-band EQ and Reverb and Delay
+sends, and the selected track's fader, meter and timeline are along the bottom.
+
+![StudioLo with a five-track session](screenshot.png)
+
 ## Install
 
 1. Download `studiolo.lunaaddon` from the latest release on this repository's **Releases**
